@@ -171,6 +171,12 @@ async def get_admin_user(current_user: dict = Depends(get_current_user)) -> dict
         raise HTTPException(status_code=403, detail="Admin access required")
     return current_user
 
+# ============ BASIC ROUTES ============
+
+@api_router.get("/")
+async def root():
+    return {"message": "Whenjiz Piggery API", "status": "running"}
+
 # ============ AUTH ROUTES ============
 
 @api_router.post("/auth/register", response_model=Token)
