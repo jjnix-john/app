@@ -1,0 +1,167 @@
+{
+  "project_name": "Whenjiz Piggery",
+  "design_philosophy": {
+    "identity": "E1 - The Anti-AI Designer",
+    "core_principles": [
+      "Fusion over Imitation: Modern Agritech meets Swiss Clarity",
+      "Emotion First: Trust, Community, and Simplicity",
+      "Accessibility is King: Design for the elderly (Large targets, high contrast)",
+      "Content is King: Tell the story of the pig and the farmer"
+    ],
+    "archetype": "Organic & Earthy (Archetype 1)",
+    "vibe": "Grounded, matte, physical, trustworthy"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Outfit, sans-serif",
+      "weights": ["600", "700"],
+      "usage": "Use for all section titles, hero text, and card headers. Friendly but sturdy.",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Public Sans, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Use for all paragraphs, labels, and UI text. Highly legible.",
+      "base_size": "text-lg (18px) - CRITICAL for elderly users"
+    },
+    "accents": {
+      "font_family": "Chivo, sans-serif",
+      "usage": "Use for numbers, prices, and data metrics."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "default": "#2F5233",
+        "foreground": "#FFFFFF",
+        "description": "Deep Forest Green - Represents growth and trust"
+      },
+      "secondary": {
+        "default": "#E07A5F",
+        "foreground": "#FFFFFF",
+        "description": "Terracotta - Warmth, earth, and pig tones"
+      },
+      "background": {
+        "default": "#F4F1DE",
+        "paper": "#FFFFFF",
+        "description": "Warm Eggshell - Reduces glare, feels organic"
+      },
+      "text": {
+        "primary": "#3D405B",
+        "secondary": "#5F6C7B",
+        "description": "Dark Blue-Grey - Softer than black, high contrast"
+      },
+      "accent": {
+        "default": "#81B29A",
+        "description": "Sage Green - Soft support color"
+      },
+      "status": {
+        "success": "#2A9D8F",
+        "warning": "#E9C46A",
+        "error": "#E76F51"
+      }
+    },
+    "rules": [
+      "Never use pure black (#000000). Use #3D405B.",
+      "Backgrounds should be #F4F1DE (Eggshell) generally, with #FFFFFF (White) for cards to create depth.",
+      "Primary buttons must be #2F5233 with #FFFFFF text.",
+      "Focus rings must be #E07A5F (Terracotta) for high visibility."
+    ]
+  },
+  "layout": {
+    "spacing_system": {
+      "base": "Generous. Use p-6 or p-8 where others use p-4.",
+      "gap": "gap-6 or gap-8 to prevent accidental clicks.",
+      "container_padding": "px-4 md:px-8 lg:px-12"
+    },
+    "grid_strategy": {
+      "marketing": "Mode A (Tetris Grid) - Asymmetric layouts for Home/About.",
+      "dashboard": "Mode B (High Density) - But with larger gaps (gap-6) for elderly users.",
+      "listings": "Simple Grid - grid-cols-1 md:grid-cols-2 lg:grid-cols-3. Big cards."
+    },
+    "alignment": "Left-aligned text for readability. Centered only for Hero headlines."
+  },
+  "components": {
+    "buttons": {
+      "style": "Pill-shaped (rounded-full) or Soft Rect (rounded-xl).",
+      "size": "Large (h-12 or h-14). Text must be text-lg.",
+      "interaction": "Scale up slightly on hover (scale-105).",
+      "shadow": "shadow-md hover:shadow-lg"
+    },
+    "cards": {
+      "style": "Flat white background (#FFFFFF) on Eggshell body.",
+      "border": "1px solid #E0E0E0 (Subtle).",
+      "radius": "rounded-2xl",
+      "padding": "p-6",
+      "shadow": "shadow-sm hover:shadow-md transition-all duration-300"
+    },
+    "navigation": {
+      "style": "Sticky header. Solid background #F4F1DE or White.",
+      "links": "Large text (text-lg), clear active states (underline or bold color).",
+      "mobile": "No hidden hamburger if possible. If needed, make the icon HUGE (w-10 h-10)."
+    },
+    "contract_display": {
+      "style": "Paper-like texture or border-l-4 border-secondary.",
+      "typography": "Monospace for the actual terms, Sans for the summary.",
+      "highlight": "Highlight the 50/50 split and 2-piglet rule in a dedicated colored box."
+    }
+  },
+  "visual_enhancers": {
+    "textures": "Subtle grain/noise overlay on the background to feel 'printed'.",
+    "shadows": "Soft, diffuse shadows. No harsh black shadows.",
+    "icons": "Phosphor Icons (Duotone) - Friendly and clear.",
+    "images": "High-quality, authentic photography. No stock-looking 3D renders."
+  },
+  "image_urls": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1674880785058-2c98aff0a62f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxwaWclMjBmYXJtJTIwcG9ydHJhaXQlMjBoZWFsdGh5JTIwcGlnc3xlbnwwfHx8fDE3NzA2NTA0MDV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Pigs walking together on a farm",
+      "category": "hero"
+    },
+    "pig_listing_1": {
+      "url": "https://images.unsplash.com/photo-1762655338189-58dd9a5bea18?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwyfHxwaWclMjBmYXJtJTIwcG9ydHJhaXQlMjBoZWFsdGh5JTIwcGlnc3xlbnwwfHx8fDE3NzA2NTA0MDV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "White pig with black spot",
+      "category": "listing"
+    },
+    "pig_listing_2": {
+      "url": "https://images.unsplash.com/photo-1752673204345-0f6b77dbe95b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHxwaWclMjBmYXJtJTIwcG9ydHJhaXQlMjBoZWFsdGh5JTIwcGlnc3xlbnwwfHx8fDE3NzA2NTA0MDV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Sleeping piglet",
+      "category": "listing"
+    },
+    "farmer_about": {
+      "url": "https://images.unsplash.com/photo-1595956481935-a9e254951d49?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxoYXBweSUyMGZhcm1lciUyMHBvcnRyYWl0JTIwZWxkZXJseSUyMGZyaWVuZGx5fGVufDB8fHx8MTc3MDY1MDQwOXww&ixlib=rb-4.1.0&q=85",
+      "description": "Smiling farmer in plaid shirt",
+      "category": "about"
+    }
+  },
+  "accessibility_checklist": [
+    "Text size must be at least 18px for body.",
+    "Contrast ratio must be AAA (7:1) for main text.",
+    "Buttons must be at least 48px height.",
+    "Interactive elements must have a visible focus state.",
+    "Avoid relying on color alone for status (use icons + text)."
+  ],
+  "instructions_to_main_agent": {
+    "general": "Build a hybrid app. Marketing pages (Home, About) should feel organic and welcoming. The App side (Dashboard, Listings) must be high-utility and extremely simple.",
+    "contract_logic": "Ensure the Terms & Agreements page clearly visualizes the '50/50 split' and '2 piglets' rule. Use a diagram or simple icons.",
+    "messaging": "The messaging interface should look like a simplified WhatsApp. Big bubbles, clear timestamps.",
+    "admin": "The Admin dashboard should allow adding pigs with: Photo, Age, Weight, Breed, Health Status. Use big form inputs."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) sparingly, prefer solid organic cards for this specific project.",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors.",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Components MUST use named exports",
+    "Pages MUST use default exports",
+    "Use sonner for toasts"
+  ]
+}
